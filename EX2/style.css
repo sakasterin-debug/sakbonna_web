@@ -1,0 +1,30 @@
+
+/* Give the <body> a background of #f4f4f4  */
+body{
+    background-color: #f4f4f4;
+    padding: 100px;
+}
+
+/* Make the element with id <header> have a navy background and white text  */
+#header{
+    color: white;
+    background-color: blue;
+    text-align: center;
+}
+
+/* Make the .title class darkblue and 32px font-size  */
+h1{
+    color: blue;
+    font-weight: 1000;
+}
+
+/* Make the .intro class italic and gray  */
+.intro{
+    color: grey;
+    font-style: italic;
+}
+
+/* Make all <li> elements blue (pick your own hex blue)  */
+ul{
+    color: blue;
+}
